@@ -1,0 +1,28 @@
+# Core
+python-dotenv
+loguru
+tf-keras
+
+# Data
+kaggle
+pandas
+scikit-learn
+requests
+
+# Model
+torch
+transformers
+sentence-transformers
+accelerate>=0.26.0
+
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+PyMuPDF
+
+# Web
+streamlit
+
+# Testing
+pytest

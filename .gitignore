@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# venv
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Data
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Models
+models/*
+!models/.gitkeep
+
+# Kaggle
+kaggle.json
+
+# Docker
+.dockerignore
+docker-compose.yml
+
+# Other
+*.log
+.DS_Store
+Resume.csv
+UpdatedResumeDataSet.csv
